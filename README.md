@@ -1,16 +1,17 @@
-  # Shah Vipul - Senior Full-Stack & GenAI Developer Portfolio
+# Shah Vipul · personal site
 
-A modern, high-performance portfolio website built with **React 19**, **Vite**, **Tailwind CSS**, **Framer Motion**, and **Lucide React**.
+Personal site. React + Vite + Tailwind.
 
 ## 🚀 Live Demo & Deployment
 - **GitHub Pages:** [https://sv96.github.io/vipul-dev/](https://sv96.github.io/vipul-dev/)
 - **Repository:** [https://github.com/SV96/vipul-dev](https://github.com/SV96/vipul-dev)
 
-## 🛠️ Tech Stack
-- **Framework & Build Tool:** React 19, Vite
-- **Styling & UI:** Tailwind CSS v4, Framer Motion, Lucide Icons
-- **Interactive Features:** Dynamic Theme Switcher (Dark/Light/Cyberpunk), Canvas Confetti, EmailJS Contact Form
-- **Hosting & CI/CD:** GitHub Pages via GitHub Actions
+## Tech Stack
+- React 19, Vite, Tailwind CSS v4
+- EmailJS for the contact form
+- GitHub Pages via GitHub Actions
+
+All site copy lives in `src/data/content.js`.
 
 ## 📦 Local Development
 

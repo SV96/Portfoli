@@ -1,26 +1,34 @@
 <!doctype html>
-<html lang="en" class="dark scroll-smooth">
+<html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Shah Vipul | Senior Full-Stack & GenAI Developer (6+ Yrs Exp)</title>
-    <meta name="description" content="Portfolio of Shah Vipul - Senior Software Developer with 6+ years experience in React.js, Next.js, Node.js, Python, PostgreSQL, AWS, and cutting-edge GenAI agentic architectures (CrewAI, LangChain, RAG)." />
+    <title>Shah Vipul · Software developer</title>
+    <meta name="description" content="Shah Vipul is a software developer in Ahmedabad. Six years building insurance platforms with React, Node and Python, and more recently LLM tools: agent pipelines, RAG and natural-language SQL." />
     <meta name="author" content="Shah Vipul" />
-    <meta name="keywords" content="Shah Vipul, Full Stack Developer, Senior Software Developer, React.js, Node.js, CrewAI, GenAI Developer, InsurTech, Python Developer, Ahmedabad" />
+    <meta name="theme-color" content="#f7f4ee" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#151412" media="(prefers-color-scheme: dark)" />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="Shah Vipul | Senior Full-Stack & GenAI Developer" />
-    <meta property="og:description" content="6+ years building high-concurrency InsurTech platforms and autonomous GenAI systems — React, Node.js, Python, CrewAI, LangChain, RAG." />
+    <meta property="og:title" content="Shah Vipul · Software developer" />
+    <meta property="og:description" content="Insurance software, and lately, AI tools that do real work." />
     <meta property="og:url" content="https://sv96.github.io/vipul-dev/" />
-    <meta property="og:image" content="https://sv96.github.io/vipul-dev/favicon.svg" />
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="Shah Vipul | Senior Full-Stack & GenAI Developer" />
-    <meta name="twitter:description" content="6+ years building high-concurrency InsurTech platforms and autonomous GenAI systems — React, Node.js, Python, CrewAI, LangChain, RAG." />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet" />
+    <script>
+      // Set the theme before first paint so there's no flash.
+      (function () {
+        try {
+          var saved = localStorage.getItem('theme');
+          var dark = saved ? saved === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches;
+          if (dark) document.documentElement.classList.add('dark');
+        } catch (e) {}
+      })();
+    </script>
   </head>
-  <body class="antialiased font-sans">
+  <body class="antialiased">
     <div id="root"></div>
     <script type="module" src="/src/main.jsx"></script>
   </body>
