@@ -16,12 +16,12 @@ export const profile = {
 
 export const intro = {
   headline: [
-    'I build software for insurance companies, and lately, ',
+    'I build software for businesses, and lately, ',
     { em: 'AI tools that do real work' },
     '.',
   ],
   paragraphs: [
-    "For the past six years I've been at Digiqt Technolabs, building products for insurance and fintech clients: quote calculators, policy journeys and the dashboards behind them. React up front, Django or Express behind, Postgres underneath.",
+    "For the past six years I've been at Digiqt Technolabs, building products for fintech and enterprise clients: pricing calculators, customer journeys and the dashboards behind them. React up front, Django or Express behind, Postgres underneath.",
     'These days a good share of my time goes into LLM projects: agent pipelines, retrieval, and getting a database to answer questions asked in plain English. I care most about the unglamorous part, which is making those things behave the same way on the hundredth run as on the first.',
   ],
 };
