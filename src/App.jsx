@@ -4,8 +4,10 @@ import Work from './components/Work';
 import About from './components/About';
 import Contact from './components/Contact';
 import Footer from './components/Footer';
+import useVisitorTracking from './hooks/useVisitorTracking';
 
 export default function App() {
+  useVisitorTracking();
   return (
     <div id="top" className="mx-auto max-w-5xl px-6 sm:px-10">
       <a

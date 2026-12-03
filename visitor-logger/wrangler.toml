@@ -1,0 +1,13 @@
+name = "visitor-logger"
+account_id = "802112f07738cffd3bb9a89da98f8b87"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+
+[vars]
+# Comma-separated list of sites allowed to send visits
+ALLOWED_ORIGINS = "https://sv96.github.io,http://localhost:5173"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "portfolio-visitors"
+database_id = "ce7cdfe6-b707-48f8-a550-3225d18709ca"
