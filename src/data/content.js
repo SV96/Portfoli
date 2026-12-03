@@ -82,7 +82,7 @@ export const work = [
   },
   {
     year: '2023',
-    title: 'HDFC Life term insurance chatbot',
+    title: 'Term insurance chatbot for a life insurer',
     summary: 'Conversational journeys that help people pick a term plan.',
     notes: [
       'I designed several of the conversation flows and the plumbing behind them. Most of the work was on speed, with caching and polling to keep replies quick, and on getting through a strict InfoSec review. A ratings loop fed back into which answers needed work.',
